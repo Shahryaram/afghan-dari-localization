@@ -2,7 +2,7 @@
 
 ## Goal
 
-Strengthen Afghan Dari Localization with better evidence: textbooks, dictionaries, grammars, institutional materials, real Afghan usage, and expert review.
+Strengthen Dari Localization with better evidence: textbooks, dictionaries, grammars, institutional materials, real Afghan usage, and expert review.
 
 ## Textbook/resource bibliography
 

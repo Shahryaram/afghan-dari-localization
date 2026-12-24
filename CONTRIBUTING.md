@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve Afghan Dari localization resources.
+Thank you for helping improve Dari localization resources.
 
 ## Principles
 
@@ -14,7 +14,7 @@ Thank you for helping improve Afghan Dari localization resources.
 
 - Glossary rows with Afghan source evidence.
 - Corrections to preferred/avoid terms with register and context.
-- Before/after examples showing Iranian Persian localized into Afghan Dari.
+- Before/after examples showing Iranian Persian localized into Dari.
 - Translation/editing failure cases with diagnosis.
 - Platform adapter improvements for Claude, ChatGPT, Gemini, Perplexity, or generic LLMs.
 - Evaluation cases with expected behavior and scoring notes.
@@ -22,7 +22,7 @@ Thank you for helping improve Afghan Dari localization resources.
 
 ## Glossary row standard
 
-Include: English concept, Afghan Dari preferred term, Iranian form to avoid if relevant, domain/register, example sentence, usage note, source, and status.
+Include: English concept, Dari preferred term, Iranian form to avoid if relevant, domain/register, example sentence, usage note, source, and status.
 
 Statuses: `verified`, `verified-nuance`, `verify`.
 

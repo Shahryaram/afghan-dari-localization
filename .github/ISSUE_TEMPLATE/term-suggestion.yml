@@ -1,5 +1,5 @@
 name: Term suggestion
-description: Suggest or correct an Afghan Dari term
+description: Suggest or correct an Dari term
 title: "[Term] "
 labels: ["terminology"]
 body:
@@ -12,7 +12,7 @@ body:
   - type: input
     id: dari
     attributes:
-      label: Afghan Dari preferred term
+      label: Dari preferred term
     validations:
       required: true
   - type: input

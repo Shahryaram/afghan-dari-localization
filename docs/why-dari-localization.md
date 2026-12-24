@@ -8,7 +8,7 @@ But that only works if the language is right.
 
 Dari is Afghanistan's lingua franca and one of its two official languages. Estimates vary, but Dari speakers total roughly 33 million, and Dari is understood by most people in Afghanistan.
 
-Most AI systems, however, are trained mainly on English and Iranian Persian (Farsi). Iranian Persian and Afghan Dari are close relatives, not the same standard. AI output in "Persian" often uses Iranian vocabulary, terminology, calendar names, register, and spelling habits. For an ordinary Afghan student, child, or new reader, those words may be unfamiliar or confusing. A lesson can be correct and still not be understood.
+Most AI systems, however, are trained mainly on English and Iranian Persian (Farsi). Iranian Persian and Dari are close relatives, not the same standard. AI output in "Persian" often uses Iranian vocabulary, terminology, calendar names, register, and spelling habits. For an ordinary Afghan student, child, or new reader, those words may be unfamiliar or confusing. A lesson can be correct and still not be understood.
 
 This is a solvable barrier. It does not require waiting for a perfect model. It requires shared best practices, prompts, glossaries, examples, and evaluation resources, in one open place, so today's tools produce output Afghan readers actually use.
 
@@ -22,7 +22,7 @@ For learners outside formal school, in community classes, or in diaspora familie
 
 Phase 1 (text, now):
 - Localization, translation, and editing instructions for major AI platforms.
-- Contrastive glossaries: Iranian term, Afghan Dari term, domain, source, status.
+- Contrastive glossaries: Iranian term, Dari term, domain, source, status.
 - Clear-writing foundations for children, new readers, and general audiences.
 - Before/after examples and failure patterns.
 - Evaluation cases (DariBench) to measure whether a model writes real Dari.

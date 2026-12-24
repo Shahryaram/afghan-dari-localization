@@ -1,8 +1,8 @@
-# Afghan Dari Localization
+# Dari Localization
 
-Open resources for writing, editing, translating, and localizing text into natural Afghan Dari with AI tools.
+Open resources for writing, editing, translating, and localizing text into natural Dari with AI tools.
 
-Iranian Persian and Afghan Dari are closely related varieties of Persian. They share much formal grammar and vocabulary, but they are not interchangeable in careful Afghan-facing writing. AI systems often default to Iranian Persian because training data and web resources lean Iranian. The result can be fluent Persian that still sounds foreign in Afghanistan: wrong terms, wrong calendar names, Tehran colloquial forms, Farhangestan coinages, register bleeding, and cultural assumptions that do not fit.
+Dari and Farsi are the same language. The formal written language is shared, and speakers understand each other. Differences appear mainly in spoken usage, vocabulary, and local terms, and they grow with geography: some regions understand each other very clearly, others less so. This project does not take a position in debates about naming. It focuses on practical usage: words and forms Afghan readers actually use. AI systems often default to Iranian Persian because training data and web resources lean Iranian. The result can be fluent Persian that still sounds foreign in Afghanistan: wrong terms, wrong calendar names, Tehran colloquial forms, Farhangestan coinages, register bleeding, and cultural assumptions that do not fit.
 
 This project collects structured, reusable resources to close that gap.
 
@@ -52,7 +52,7 @@ Public since December 2026, early and improving in the open. See `ROADMAP.md`. L
 
 Contributions are welcome, especially:
 
-- Afghan Dari term evidence from real usage.
+- Dari term evidence from real usage.
 - Corrections to glossary rows with sources.
 - Before/after localization examples.
 - Platform adapter improvements.

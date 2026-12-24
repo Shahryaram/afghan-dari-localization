@@ -26,7 +26,7 @@ Use this file for dated intake before rules are merged into `afghan-dari-writing
 
 ### 2026-11-28 — Project seed created
 
-- Source or input: the maintainer supplied `Master Instruction Prompt: Afghan Dari Localization & Writing Reference Guide` and asked for a project folder for a living Dari guideline.
+- Source or input: the maintainer supplied `Master Instruction Prompt: Dari Localization & Writing Reference Guide` and asked for a project folder for a living Dari guideline.
 - What it claims or shows: AI Dari output often fails through Iranian Farsi bias, literal translation, register bleeding, orthographic inconsistency, and cultural blind spots.
 - Example(s): شفاخانه vs بیمارستان; شاروالی vs شهرداری; تذکره vs شناسنامه; Afghan Solar Hijri month names.
 - Affected guide section: whole guide.
@@ -44,8 +44,8 @@ Use this file for dated intake before rules are merged into `afghan-dari-writing
 
 ### 2026-11-28 — Sections 4–6 verification pass
 
-- Source or input: Persian orthography notes on های بیان حرکت; ZWNJ references; Brill Arabic/Persian encoding best practices; W3C bidi guidance; Afghan Dari orthography note; Persian word-order/passive grammar sources; Afghan Persian grammar and Dari textbook excerpts; Dari IPA illustration; Dari phrasebook; project RTL layout rule.
-- What it claims or shows: non-pronounced final ه drops before ی/ان in ordinary modern prose (زندگی، تشنگی، ستارگان), while pronounced ه is an exception; Afghan official orthography reportedly writes زنده گی but is little used in publications. ZWNJ is required for می/نمی and ها-type suffixes, but not every compound takes ZWNJ. Persian ی/ک are U+06CC/U+06A9. Bidi neutral punctuation can misplace around LTR runs. Persian canonical order is SOV with flexible order. Passive is legitimate when the agent is unknown/unimportant. Afghan Dari does not use Iranian داشتن progressive as the default; colloquial روان patterns exist. شما is polite address; spoken polite plural commonly ends in ـین.
+- Source or input: Persian orthography notes on های بیان حرکت; ZWNJ references; Brill Arabic/Persian encoding best practices; W3C bidi guidance; Dari orthography note; Persian word-order/passive grammar sources; Afghan Persian grammar and Dari textbook excerpts; Dari IPA illustration; Dari phrasebook; project RTL layout rule.
+- What it claims or shows: non-pronounced final ه drops before ی/ان in ordinary modern prose (زندگی، تشنگی، ستارگان), while pronounced ه is an exception; Afghan official orthography reportedly writes زنده گی but is little used in publications. ZWNJ is required for می/نمی and ها-type suffixes, but not every compound takes ZWNJ. Persian ی/ک are U+06CC/U+06A9. Bidi neutral punctuation can misplace around LTR runs. Persian canonical order is SOV with flexible order. Passive is legitimate when the agent is unknown/unimportant. Dari does not use Iranian داشتن progressive as the default; colloquial روان patterns exist. شما is polite address; spoken polite plural commonly ends in ـین.
 - Example(s): زندگی، ستارگان، خانه‌ها، آشپزخانه، می‌خوانم، باران باریده روان است، هستین، دارین، ببخشین.
 - Affected guide section: Sections 4–6.
 - Status: core confirmed with corrections. Remaining `[VERIFY]`: Afghan official-orthography variant policy, loanword spellings such as پروگرام/کورس and تلیفون/تیلیفون, numeral policy, and the user's preferred depth for conversational Kabul examples.
@@ -98,7 +98,7 @@ Use this file for dated intake before rules are merged into `afghan-dari-writing
 
 ### 2026-11-28 — Third domain glossary: NGO, development, public information
 
-- Source or input: guide Section 9 build order; UNICEF Afghanistan Dari humanitarian situation reports; UNAMA Dari human-rights and protection reports; Afghan Dari news wording on humanitarian funds; AHF Accountability to Affected People guidance.
+- Source or input: guide Section 9 build order; UNICEF Afghanistan Dari humanitarian situation reports; UNAMA Dari human-rights and protection reports; Dari news wording on humanitarian funds; AHF Accountability to Affected People guidance.
 - What it claims or shows: Afghan NGO Dari supports کمک‌های بشردوستانه، نیازمندان، افراد آسیب‌پذیر، نیازسنجی بشردوستانه، خدمات صحی و تغذیوی، کمک‌های نقدی چندمنظوره، حفاظت اطفال، آب فاضلاب و حفظ الصحه، تمویل‌کنندگان، سازمان‌های همکار، گزارش وضعیت بشری، حقوق بشر، محافظت افراد ملکی، نظارت، گزارش‌دهی، دادخواهی. Accountability concepts require transparency, feedback/complaints, participation, and monitoring/evaluation.
 - Example(s): کمک‌های بشردوستانه به نیازمندان رسید؛ نیازسنجی بشردوستانه انجام شد؛ خدمات صحی در مرکز ثابت ارائه می‌شود؛ حقوق بشر باید محافظت شود؛ شکایت از طریق میکانیزم بازخورد ثبت شد.
 - Affected guide section: Section 9 and new file domain-glossary-ngo-development.csv.
@@ -116,7 +116,7 @@ Use this file for dated intake before rules are merged into `afghan-dari-writing
 
 ### 2026-11-28 — Prohibited Iranian coined terms list
 
-- Source or input: the maintainer requested a deep-research list of at least 500 Iranian coined terms that should not be used in Afghan Dari, as one long list for training/QA. Sources used: Farhangestan approved computer/IT terms republished by the Informatic Society of Iran; Farhangestan first general approved terms list; بگوئیم-نگوئیم examples for well-known replacements such as رایانه and یارانه.
+- Source or input: the maintainer requested a deep-research list of at least 500 Iranian coined terms that should not be used in Dari, as one long list for training/QA. Sources used: Farhangestan approved computer/IT terms republished by the Informatic Society of Iran; Farhangestan first general approved terms list; بگوئیم-نگوئیم examples for well-known replacements such as رایانه and یارانه.
 - What it claims or shows: Iran's Farhangestan coined Persian replacements for foreign and technical terms, including 716 computer/IT equivalents by 2007 in the cited list and a first general list of 222 public terms. Examples include رایانه، نرم‌افزار، یارانه، پیامک، پیام‌رسان، وبگاه، دادگان، سامانه، گزینگان، موشی، پرسمان، وب‌نوشت، رایا سپهر، دورنگار، پیام نگار، فن آوری.
 - Example(s): رایانه، نرم‌افزار، یارانه، پیامک، وبگاه، دادگان، گزینگان، موشی، پرسمان، وب‌نوشت، دورنگار، پیام نگار.
 - Affected guide section: Section 3.5 and new file prohibited-iranian-terms.txt.

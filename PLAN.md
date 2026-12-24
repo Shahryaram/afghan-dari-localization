@@ -2,9 +2,9 @@
 
 ## Idea
 
-Build a public, structured resource that helps people and AI systems produce natural Afghan Dari instead of generic or Iranian-leaning Persian.
+Build a public, structured resource that helps people and AI systems produce natural Dari instead of generic or Iranian-leaning Persian.
 
-The core claim is simple: Iranian Persian and Afghan Dari are the same broad language family and share much formal structure, but careful Afghan-facing writing needs Afghan vocabulary, institutions, calendar, register, orthography, cultural sensitivity, and some grammar-pattern choices.
+The core claim is simple: Iranian Persian and Dari are the same broad language family and share much formal structure, but careful Afghan-facing writing needs Afghan vocabulary, institutions, calendar, register, orthography, cultural sensitivity, and some grammar-pattern choices.
 
 ## Phase 1: Text localization
 
@@ -15,14 +15,14 @@ Gather the differences and turn them into instructions, data, examples, and plat
 ### Workstreams
 
 1. **Differences inventory**
-   - Contrastive lexicon: Afghan Dari preferred terms vs Iranian forms to avoid.
+   - Contrastive lexicon: Dari preferred terms vs Iranian forms to avoid.
    - Prohibited/coined Iranian terms list.
    - Calendar, institutions, education, health, NGO, business, technology, and everyday vocabulary.
    - Grammar and register differences that affect writing.
    - Orthography: ZWNJ, ی/ک, silent ه, digits, punctuation, RTL layout.
 
 2. **Guides**
-   - Main Afghan Dari writing/localization guide.
+   - Main Dari writing/localization guide.
    - Clear-writing foundations.
    - Translation best practices: intention and localization by default; close control for contracts/high-stakes text.
 
@@ -65,7 +65,7 @@ Week 4: public-release review: privacy, license, citations, contributor onboardi
 
 ## Success criteria
 
-- A new user can download the repo and set up an Afghan Dari assistant in under 30 minutes.
+- A new user can download the repo and set up an Dari assistant in under 30 minutes.
 - Outputs use Afghan terms/calendar/register consistently.
 - Iranian research text can be localized without changing facts.
 - Contributors can propose terms/examples with evidence and review status.

@@ -1,12 +1,12 @@
-# Foundations of Clear Writing in Afghan Dari
+# Foundations of Clear Writing in Dari
 
 Version: 1.0 supplement  
 Date: 2026-11-28  
-Status: preliminary training supplement for the Afghan Dari Localization project. Use with `afghan-dari-writing-guide.md`, the glossaries, and `prohibited-iranian-terms.txt`.
+Status: preliminary training supplement for the Dari Localization project. Use with `afghan-dari-writing-guide.md`, the glossaries, and `prohibited-iranian-terms.txt`.
 
 ## Purpose
 
-This supplement teaches an AI model how to write clear Afghan Dari, not only which words to choose. It covers the shared Persian grammar base, the Afghan Dari differences that matter in writing, register control, sentence and paragraph structure, translation from English, and quality checks.
+This supplement teaches an AI model how to write clear Dari, not only which words to choose. It covers the shared Persian grammar base, the Dari differences that matter in writing, register control, sentence and paragraph structure, translation from English, and quality checks.
 
 Core rule: write Standard Kabul Dari for Afghanistan. Formal written Dari shares much grammar with formal Iranian Persian, but vocabulary, calendar names, some verb patterns, pronunciation-linked spelling choices, and institutional usage differ. Do not treat Dari as Iranian Persian with a few word swaps.
 
@@ -45,7 +45,7 @@ Use را after a definite or specific direct object.
 - کتاب را خواندم. = I read the book.
 - کتاب خواندم. = I read a book / I read books, depending on context.
 - In translation, check whether English “the,” a name, a possessive, or prior context makes the object specific. If yes, را is usually needed.
-- Afghan Dari also preserves older dative-like uses of را in some speech, such as مرا گفت (“said to me”), but formal clear writing should normally use به من گفت unless quoting speech or using a recognized idiom.
+- Dari also preserves older dative-like uses of را in some speech, such as مرا گفت (“said to me”), but formal clear writing should normally use به من گفت unless quoting speech or using a recognized idiom.
 
 ### 2.4 Prepositions and postpositional clarity
 
@@ -54,7 +54,7 @@ Dari uses prepositions before noun phrases: در، به، از، با، برای
 - Keep the preposition with its noun phrase.
 - Avoid Iranian colloquial تو for “in/inside” in Afghan writing; use در.
 - با is correct in formal writing. Colloquial Afghan کتی/همراه forms belong only in conversational examples.
-- Do not use Iranian inflected preposition forms such as بهت، ازش، باهشون in Afghan Dari output.
+- Do not use Iranian inflected preposition forms such as بهت، ازش، باهشون in Dari output.
 
 ### 2.5 Questions
 
@@ -84,7 +84,7 @@ Most verbs have a past stem and a present stem. Learn or verify both before conj
 ### 3.2 Present and ongoing action
 
 - می‌ + present stem + ending covers present and often ongoing action: کتاب می‌خوانم can mean “I read” or “I am reading.”
-- Do not import the Iranian داشتن progressive as the Afghan default: avoid دارم کتاب می‌خوانم for Afghan Dari. Use همین حالا کتاب می‌خوانم when ongoing action must be explicit.
+- Do not import the Iranian داشتن progressive as the Afghan default: avoid دارم کتاب می‌خوانم for Dari. Use همین حالا کتاب می‌خوانم when ongoing action must be explicit.
 - Conversational Afghan ongoing patterns include past participle + روان + بودن: درس خوانده روان است. Use only in conversational register or quoted speech.
 
 ### 3.3 Past forms

@@ -1,6 +1,6 @@
 # Credits and Attribution
 
-This project is a synthesis of Afghan Dari usage research, public sources, contributor corrections, expert review, and maintainer review.
+This project is a synthesis of Dari usage research, public sources, contributor corrections, expert review, and maintainer review.
 
 ## Attribution rules
 

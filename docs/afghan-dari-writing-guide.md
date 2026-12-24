@@ -1,4 +1,4 @@
-# Afghan Dari Localization & Writing Reference Guide
+# Dari Localization & Writing Reference Guide
 
 Version: 1.4 preliminary working draft  
 Date: 2026-11-28  
@@ -6,7 +6,7 @@ Status: living reference, not final. Sections 1–10 received a first verificati
 
 ## 0. Purpose and scope
 
-This guide is for drafting, translating, transcreating, brainstorming, and editing Afghan Dari for Afghanistan-facing work. The target standard is Standard Kabul Dari (دری معیار کابل), used in Afghan administration, education, media, NGOs, business, and public information.
+This guide is for drafting, translating, transcreating, brainstorming, and editing Dari for Afghanistan-facing work. The target standard is Standard Kabul Dari (دری معیار کابل), used in Afghan administration, education, media, NGOs, business, and public information.
 
 The guide is written mainly in English so AI models and human editors can follow the logic precisely. Dari examples are given in clean Dari. When the final product is Dari-only, convert layout to right-to-left rules in Section 3.6.
 
@@ -16,7 +16,7 @@ Core goal: produce Dari that sounds native to Afghan readers and needs minimal h
 
 ### 1.1 Instruction hierarchy
 
-- [HARD RULE] For the user's Afghanistan-facing work, treat casual references to “Farsi” or “Persian” as Afghan Dari unless the user explicitly asks for Iranian Persian or an Iran-specific audience.
+- [HARD RULE] For the user's Afghanistan-facing work, treat casual references to “Farsi” or “Persian” as Dari unless the user explicitly asks for Iranian Persian or an Iran-specific audience.
 - [HARD RULE] Preserve the source facts. Do not invent dates, titles, registration status, contacts, prices, institutional claims, quotations, or cultural details.
 - [HARD RULE] Translate meaning and intent, not English word order. English is an information source, not a sentence template.
 - [PREFERRED] Use this guide as a retrieval/style source: read the relevant section, apply the rule tags, then run the QA checklist before output.
@@ -47,7 +47,7 @@ Write in Standard Kabul Dari for Afghanistan. Avoid Iranian Farsi vocabulary, Ir
 - Log failures by cause, not only by surface error. Example: “شناسنامه used for تذکره” is an Iranian-vocabulary failure; “گزارش توسط تیم بررسی شد” is a passive-calque failure.
 - Normalize text before judging it: Unicode NFC, ی/ک instead of ي/ك, preserved ZWNJ (U+200C), no tatweel unless intentionally used, and consistent numerals.
 - Arabic-script tokenization can split words around ZWNJ and suffixes. Do not “fix” Dari by removing ZWNJ; correct ZWNJ is part of spelling and readability.
-- Fine-tuning or dataset building needs high-quality Afghan Dari examples with source, register, domain, and correction notes. Do not train on unreviewed model output; that recycles the same Iranian-bias and translationese errors.
+- Fine-tuning or dataset building needs high-quality Dari examples with source, register, domain, and correction notes. Do not train on unreviewed model output; that recycles the same Iranian-bias and translationese errors.
 
 Verification note (2026-11-28): Section 1's core diagnosis is supported by recent Persian/Dari LLM evaluation work describing representational bias toward Iranian webspace and Iranian-standard resources, and by Persian script research showing that ZWNJ/space errors affect readability, correctness, and model behaviour. Sources: *One Language, Three of Its Voices* (https://aclanthology.org/2026.silkroadnlp-1.10.pdf); *PerSpaCor* (https://aclanthology.org/2025.ranlp-1.40.pdf).
 
@@ -57,7 +57,7 @@ Use `dari-clear-writing-foundations.md` with this guide when training or prompti
 
 ### 1.6 Translation best-practices supplement
 
-Use `translation-best-practices-dari.md` when the task is translation. Default: convey intention and localize into natural Afghan Dari, not word-by-word rendering. Use close formal control only where the text type requires it, such as contracts, legal filings, medical/safety instructions, or quoted definitions; even then preserve legal/technical effect, defined terms, modality, and structure rather than English word order.
+Use `translation-best-practices-dari.md` when the task is translation. Default: convey intention and localize into natural Dari, not word-by-word rendering. Use close formal control only where the text type requires it, such as contracts, legal filings, medical/safety instructions, or quoted definitions; even then preserve legal/technical effect, defined terms, modality, and structure rather than English word order.
 
 ### 1.7 Copy-ready model instructions
 
@@ -77,7 +77,7 @@ Use `gemini-dari-skill-instructions.md` when the maintainer needs a compact inst
 
 ### 3.1 Seed lexicon
 
-| English concept | Afghan Dari preferred | Iranian Farsi avoid | Usage note |
+| English concept | Dari preferred | Iranian Farsi avoid | Usage note |
 |---|---|---|---|
 | Hospital | شفاخانه | بیمارستان | Standard across Afghan registers. |
 | Municipality | شاروالی | شهرداری | Official Afghan administrative term. |
@@ -149,7 +149,7 @@ Register labels for these everyday meanings are now in `glossary-starter.csv`. `
 
 ### 3.5 Prohibited Iranian coined terms
 
-Use `prohibited-iranian-terms.txt` as a training and QA blocklist for Afghan Dari output. It contains 1,057 Iranian coined or Iranian-standard replacement terms drawn mainly from Farhangestan approved-term lists, especially computer/IT terms and the first general approved list. Do not use these terms in Afghan Dari content. Prefer established Afghan Dari usage, or the English loanword already used in Afghanistan for technology and modern concepts (for example کمپیوتر، سافت‌ویر، انترنت، موبایل، ایمیل، اپلیکیشن). Sensitive shared terms that Afghans may use in some institutions, such as دانشگاه, are not treated as automatic errors by this blocklist.
+Use `prohibited-iranian-terms.txt` as a training and QA blocklist for Dari output. It contains 1,057 Iranian coined or Iranian-standard replacement terms drawn mainly from Farhangestan approved-term lists, especially computer/IT terms and the first general approved list. Do not use these terms in Dari content. Prefer established Dari usage, or the English loanword already used in Afghanistan for technology and modern concepts (for example کمپیوتر، سافت‌ویر، انترنت، موبایل، ایمیل، اپلیکیشن). Sensitive shared terms that Afghans may use in some institutions, such as دانشگاه, are not treated as automatic errors by this blocklist.
 
 ## 4. Orthography, typography, and script hygiene
 
@@ -209,9 +209,9 @@ Verification note (2026-11-28): ZWNJ, Persian ی/ک code points, and bidirection
 ### 5.3 Progressive and tense nuances
 
 - Formal written: در حال بررسی است، جریان دارد، در دست اجرا است, depending on meaning. Simple present with a time cue can also carry progressive meaning: همین حالا کتاب می‌خوانم.
-- [AVOID] Do not import the Iranian داشتن progressive as the default Afghan form: دارم کتاب می‌خوانم. Afghan Dari commonly lets می‌خوانم cover both “I read” and “I am reading,” with حالا/همین حالا when the ongoing sense must be explicit.
+- [AVOID] Do not import the Iranian داشتن progressive as the default Afghan form: دارم کتاب می‌خوانم. Dari commonly lets می‌خوانم cover both “I read” and “I am reading,” with حالا/همین حالا when the ongoing sense must be explicit.
 - Conversational Afghan ongoing/perfect-continuous patterns include past participle + روان + بودن: باران باریده روان است، درس خوانده روان است. Tag these as spoken/colloquial; do not import them into formal prose without a reason.
-- [AVOID] Iranian spoken contractions in written Afghan Dari: می‌ریم، می‌خوام، بشه، داره as casual contractions.
+- [AVOID] Iranian spoken contractions in written Dari: می‌ریم، می‌خوام، بشه، داره as casual contractions.
 
 ### 5.4 Politeness and titles
 
@@ -259,7 +259,7 @@ For every important transformation, record:
 
 - English source
 - Flawed literal/Iranian output
-- Natural Afghan Dari
+- Natural Dari
 - Why the correction works
 - Register/domain
 
@@ -305,7 +305,7 @@ Build separate glossaries, with register notes, for:
 3. NGO, development, and public information: humanitarian, education, health, legal/civic terms.
 4. Education and training: instructions, exercises, feedback, assessment language.
 
-Each glossary row should include: concept ID, English term, part of speech or UI role, short definition, context/example sentence, preferred Afghan Dari, admitted variants, avoid/do-not-use forms, do-not-translate flag where relevant, domain/register, usage notes, source, status, and review date/owner.
+Each glossary row should include: concept ID, English term, part of speech or UI role, short definition, context/example sentence, preferred Dari, admitted variants, avoid/do-not-use forms, do-not-translate flag where relevant, domain/register, usage notes, source, status, and review date/owner.
 
 Prioritize terms that are ambiguous, high-frequency, legally or medically consequential, safety-related, brand/UI-critical, or repeatedly mistranslated. Ordinary vocabulary belongs in the contrastive lexicon; domain glossaries control concepts whose wrong equivalent changes meaning or action.
 
@@ -313,7 +313,7 @@ First domain glossary (2026-11-28): `domain-glossary-technology-ai.csv` covers T
 
 Second domain glossary (2026-11-28): `domain-glossary-business-marketing.csv` covers Business, management, and marketing with 78 rows: 43 verified, 29 verified-nuance, and 6 verify. It includes pricing, invoices/bills/receipts, sales operations, customer support, branding, social content, and calls to action. Marketing rows carry guardrails: never invent prices, discounts, deadlines, scarcity, warranty/refund terms, or results. Afghan-attested rows rely mainly on Etisalat Dari business pages, Daftarak Afghan accounting, Broozsoft Afghan graphic/marketing pages, and Pajhwok Media Service wording.
 
-Third domain glossary (2026-11-28): `domain-glossary-ngo-development.csv` covers NGO, development, and public information with 81 rows: 27 verified, 39 verified-nuance, and 15 verify. It includes humanitarian assistance, affected groups, program cycle terms, accountability/protection, health/WASH, education, and legal/civic terms. Guardrails: never promise aid or eligibility, protect personal data, publish names/photos only with consent, and verify dates, places, case counts, referral pathways, and legal/medical wording. Afghan-attested rows rely mainly on UNICEF Dari situation reports, UNAMA Dari human-rights/protection reports, Afghan Dari news wording for humanitarian funds, and AHF accountability guidance for concepts.
+Third domain glossary (2026-11-28): `domain-glossary-ngo-development.csv` covers NGO, development, and public information with 81 rows: 27 verified, 39 verified-nuance, and 15 verify. It includes humanitarian assistance, affected groups, program cycle terms, accountability/protection, health/WASH, education, and legal/civic terms. Guardrails: never promise aid or eligibility, protect personal data, publish names/photos only with consent, and verify dates, places, case counts, referral pathways, and legal/medical wording. Afghan-attested rows rely mainly on UNICEF Dari situation reports, UNAMA Dari human-rights/protection reports, Dari news wording for humanitarian funds, and AHF accountability guidance for concepts.
 
 Fourth domain glossary (2026-11-28): `domain-glossary-education-training.csv` covers Education and training with 91 rows: 34 verified, 50 verified-nuance, and 7 verify. It includes school/university levels, curriculum and materials, classroom instructions, exercises, assessment/feedback, attendance/admin, degrees, and training terms. Guardrails: do not invent grades, pass thresholds, exam dates, admissions, scholarships, or certificate status; keep feedback respectful and specific. Afghan-attested rows rely mainly on Ministry of Education textbook wording, UNICEF Dari education reporting, Afghan university pages, and Afghan assessment research for concepts. With this file, all four planned domain glossaries are built.
 
@@ -394,7 +394,7 @@ Research rule: a term is not confirmed because one model produced it. Confirm th
 | 0.8 | 2026-11-28 | Second domain glossary: built domain-glossary-business-marketing.csv with 78 business/marketing rows; pricing, invoice, branding, support, and CTA terms include no-invented-claims guardrails. |
 | 0.9 | 2026-11-28 | Third domain glossary: built domain-glossary-ngo-development.csv with 81 NGO/development/public-information rows; protection, accountability, health, and legal/civic terms include consent, privacy, and no-promised-aid guardrails. |
 | 1.0 | 2026-11-28 | Fourth domain glossary: built domain-glossary-education-training.csv with 91 education/training rows; all four planned domain glossaries are now built, still preliminary pending the maintainer review of verify rows. |
-| 1.1 | 2026-11-28 | Prohibited Iranian coined terms: added prohibited-iranian-terms.txt with 1,057 terms for training/QA; prefer Afghan Dari usage or established English loanwords used in Afghanistan. |
+| 1.1 | 2026-11-28 | Prohibited Iranian coined terms: added prohibited-iranian-terms.txt with 1,057 terms for training/QA; prefer Dari usage or established English loanwords used in Afghanistan. |
 | 1.2 | 2026-11-28 | Clear-writing foundations supplement: added dari-clear-writing-foundations.md covering Dari sentence architecture, verbs, register, paragraph structure, translation workflow, and QA. |
 | 1.3 | 2026-11-28 | Translation best-practices supplement: added translation-best-practices-dari.md covering translation types, brief, localization/transcreation, legal/technical safeguards, workflow, and MQM-style QA. |
 | 1.4 | 2026-11-28 | Copy-ready model instructions: added gemini-dari-skill-instructions.md distilling hard rules for editing, translating, and drafting from scratch. |

@@ -6,7 +6,7 @@ Checked: 2026-12-24. Stars/forks are snapshots, not quality proof.
 
 | Repository | Signal | What it is | Lesson |
 |---|---:|---|---|
-| [a-ahandani/persianskills](https://github.com/a-ahandani/persianskills) | 3 stars, updated 2026-12-19 | Agent skills for Persian varieties: Iranian Persian, Dari, Tajik. Structure: `skills/`, `catalog.json`, `site/`, `scripts/`, `CONTRIBUTING.md`, `CREDITS.md`, `LICENSE`. | Closest competitor/collaborator. Study skill packaging, catalog metadata, credits, and variety separation. Our edge: Afghan Dari depth, glossaries, prohibited terms, evals, multi-platform adapters. |
+| [a-ahandani/persianskills](https://github.com/a-ahandani/persianskills) | 3 stars, updated 2026-12-19 | Agent skills for Persian varieties: Iranian Persian, Dari, Tajik. Structure: `skills/`, `catalog.json`, `site/`, `scripts/`, `CONTRIBUTING.md`, `CREDITS.md`, `LICENSE`. | Closest competitor/collaborator. Study skill packaging, catalog metadata, credits, and variety separation. Our edge: Dari depth, glossaries, prohibited terms, evals, multi-platform adapters. |
 | [pooooooriya/salsi](https://github.com/pooooooriya/salsi) | 94 stars, updated 2026-12-19 | Persian loanword scanner plus AI-assistant skill, large dictionary, tests, docs, examples, install script. | A checker/tool makes a language repo useful beyond docs. Later: Dari checker for Iranian terms, calendar names, ZWNJ, ی/ک, register mixing. |
 | [Asmatullah-Elham190/full-ready-to-use-localization-file-for-both-English-and-Dari-](https://github.com/Asmatullah-Elham190/full-ready-to-use-localization-file-for-both-English-and-Dari-) | 4 stars | English/Dari localization file. | Small Dari-specific demand exists, but quality/structure are weak. Clear README and examples can stand out. |
 | [rahmanrezaee/afghan_dictionary](https://github.com/rahmanrezaee/afghan_dictionary) | 4 stars | Afghan dictionary app for Dari/English/Pashto. | Dictionary/app angle matters; keep data exportable for apps. |
@@ -28,7 +28,7 @@ Checked: 2026-12-24. Stars/forks are snapshots, not quality proof.
 
 | Repository | Signal | Lesson |
 |---|---:|---|
-| [MoroccoAI/Arabic-Darija-NLP-Resources](https://github.com/MoroccoAI/Arabic-Darija-NLP-Resources) | 105 stars, 21 forks | Dialect resource list can attract attention even as one README. Dari is not Darija; naming/SEO must disambiguate Afghan Dari. |
+| [MoroccoAI/Arabic-Darija-NLP-Resources](https://github.com/MoroccoAI/Arabic-Darija-NLP-Resources) | 105 stars, 21 forks | Dialect resource list can attract attention even as one README. Dari is not Darija; naming/SEO must disambiguate Dari. |
 | [01walid/awesome-arabic](https://github.com/01walid/awesome-arabic) | 567 stars, 166 forks | Curated Arabic computational resources; strong awesome-list model. |
 | [urduhack/urduhack](https://github.com/urduhack/urduhack) | 309 stars, 44 forks | RTL language toolkit with docs/examples/contributing/license. Good model if we add scripts/checker. |
 | [AI4Bharat/indicnlp_catalog](https://github.com/AI4Bharat/indicnlp_catalog) | 642 stars, 111 forks | Collaborative catalog for many languages; contributor list and catalog structure are key. |
@@ -47,11 +47,11 @@ Checked: 2026-12-24. Stars/forks are snapshots, not quality proof.
 
 1. Add a catalog file (`catalog.json`) listing guides, glossaries, prompts, platform adapters, evals, and licenses/status.
 2. Add `CREDITS.md` and source attribution rules before public launch.
-3. Add an awesome-list page for Afghan Dari resources, clearly separated from Moroccan Darija.
+3. Add an awesome-list page for Dari resources, clearly separated from Moroccan Darija.
 4. Build a small checker later: prohibited Iranian terms, Iranian month names, Arabic ی/ک, ZWNJ issues, register mixing, passive calques.
 5. Publish a DariBench-style evaluation set with model results and failure examples.
 6. Keep data machine-readable: CSV now; JSON/SQLite later for apps and agents.
 7. Add multilingual README later: English, Dari, maybe Pashto.
 8. Choose license early: docs/data and scripts may need different licenses.
 9. Make contribution easy: term suggestion, example/failure, source evidence, platform test report.
-10. Position clearly: not generic Persian, not Darija; Afghan Dari localization for AI.
+10. Position clearly: not generic Persian, not Darija; Dari localization for AI.

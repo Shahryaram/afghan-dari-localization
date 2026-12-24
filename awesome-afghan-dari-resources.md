@@ -1,6 +1,6 @@
-# Awesome Afghan Dari Resources
+# Awesome Dari Resources
 
-Curated starting points for Afghan Dari localization, NLP, datasets, textbooks, and AI writing. This is Afghan Dari, not Moroccan Darija.
+Curated starting points for Dari localization, NLP, datasets, textbooks, and AI writing. This is Dari, not Moroccan Darija.
 
 ## This project
 
@@ -44,4 +44,4 @@ See `research/research-agenda.md` for the bibliography and expert-consultation p
 
 ## Contribute
 
-Add resources with: name, link, language/variety, license, last activity, why it matters for Afghan Dari, and caution if Iranian-leaning.
+Add resources with: name, link, language/variety, license, last activity, why it matters for Dari, and caution if Iranian-leaning.

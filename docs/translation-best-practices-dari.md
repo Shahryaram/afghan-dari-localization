@@ -1,12 +1,12 @@
-# Translation Best Practices for Afghan Dari
+# Translation Best Practices for Dari
 
 Version: 1.0 supplement  
 Date: 2026-11-28  
-Status: preliminary training supplement for the Afghan Dari Localization project. Use with `afghan-dari-writing-guide.md`, `dari-clear-writing-foundations.md`, the glossaries, and `prohibited-iranian-terms.txt`.
+Status: preliminary training supplement for the Dari Localization project. Use with `afghan-dari-writing-guide.md`, `dari-clear-writing-foundations.md`, the glossaries, and `prohibited-iranian-terms.txt`.
 
 ## Core principle
 
-Translate intention, meaning, function, and effect into natural Afghan Dari. Do not translate word by word unless the text type requires close formal control, such as a contract, legal filing, medical instruction, safety notice, or quoted definition. Even then, preserve legal or technical effect, not English word order.
+Translate intention, meaning, function, and effect into natural Dari. Do not translate word by word unless the text type requires close formal control, such as a contract, legal filing, medical instruction, safety notice, or quoted definition. Even then, preserve legal or technical effect, not English word order.
 
 the user's default: the intention should be conveyed and localized. The Dari should read as if it was written for Afghan readers, while facts, obligations, numbers, dates, names, and commitments remain exact.
 
@@ -54,7 +54,7 @@ Translate the message unit, not the isolated word. Identify actor, action, objec
 
 ### 3.3 Naturalness is a quality requirement
 
-A translation that is technically defensible but sounds like English in Dari words is not finished. Read it as Afghan Dari prose. If a native reader would pause to decode the sentence, rewrite it.
+A translation that is technically defensible but sounds like English in Dari words is not finished. Read it as Dari prose. If a native reader would pause to decode the sentence, rewrite it.
 
 ### 3.4 Accuracy includes omissions and additions
 
@@ -101,9 +101,9 @@ Dari: تیم گزارش را بررسی کرد.
 
 Use passive when the actor is unknown, unimportant, or deliberately omitted: در بسته شد.
 
-### 4.5 Handle progressive aspect in Afghan Dari
+### 4.5 Handle progressive aspect in Dari
 
-Do not default to Iranian دارم می‌خوانم. Afghan Dari normally uses می‌خوانم for present/ongoing, with حالا/همین حالا when needed. Conversational روان patterns belong only in spoken register.
+Do not default to Iranian دارم می‌خوانم. Dari normally uses می‌خوانم for present/ongoing, with حالا/همین حالا when needed. Conversational روان patterns belong only in spoken register.
 
 ### 4.6 Choose شما/تو by relationship
 
@@ -226,7 +226,7 @@ A publishable Dari translation should have no critical or major errors. High-ris
 
 When an AI model translates for the user:
 
-- Treat “Farsi/Persian” as Afghan Dari unless the maintainer says Iranian Persian.
+- Treat “Farsi/Persian” as Dari unless the maintainer says Iranian Persian.
 - Use the project glossaries and prohibited-terms list.
 - State the translation type when it matters: general, localization, transcreation, legal, technical, literary, gist.
 - Preserve facts exactly. Mark uncertainty instead of inventing.

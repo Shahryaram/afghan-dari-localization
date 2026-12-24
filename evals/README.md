@@ -1,6 +1,6 @@
 # Evaluations
 
-Use these cases to test whether an AI assistant produces Afghan Dari rather than generic or Iranian-leaning Persian.
+Use these cases to test whether an AI assistant produces Dari rather than generic or Iranian-leaning Persian.
 
 Score each output for:
 

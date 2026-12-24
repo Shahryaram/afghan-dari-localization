@@ -1,11 +1,11 @@
 # DariBench Plan
 
-Question: How well do AI models actually write Afghan Dari?
+Question: How well do AI models actually write Dari?
 
 ## Tasks
 
 1. Localize Iranian Persian research text for Afghanistan.
-2. Translate English into Afghan Dari.
+2. Translate English into Dari.
 3. Edit Dari drafts for vocabulary/register/orthography.
 4. Draft Dari from notes without inventing facts.
 5. Research synthesis in Dari with citations.

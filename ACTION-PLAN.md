@@ -1,19 +1,19 @@
-# Action Plan to Enrich Afghan Dari Localization
+# Action Plan to Enrich Dari Localization
 
 Date: 2026-12-24
 Basis: `research/related-initiatives.md`
 
 ## Positioning
 
-Afghan Dari Localization should not compete as another generic Persian NLP list. Its edge is practical AI localization: Afghan Dari vocabulary, calendar, register, cultural sensitivity, glossaries, prohibited Iranian terms, platform instructions, examples, evaluations, and later pronunciation/audio.
+Dari Localization should not compete as another generic Persian NLP list. Its edge is practical AI localization: Dari vocabulary, calendar, register, cultural sensitivity, glossaries, prohibited Iranian terms, platform instructions, examples, evaluations, and later pronunciation/audio.
 
-Clear boundary: Afghan Dari, not Iranian Persian, not Moroccan Darija, not generic Farsi.
+Clear boundary: Dari, not Iranian Persian, not Moroccan Darija, not generic Farsi.
 
 ## Lessons from related repos
 
 1. **Packaging wins adoption** — `persianskills` and `translate-book` show catalog metadata, skill folders, credits, license, docs, scripts, and tests.
 2. **A tool beats docs alone** — `salsi`, `hazm`, `urduhack`, and Persian localization utilities show users return for checkers/normalizers.
-3. **Curated lists attract contributors** — awesome Persian/Arabic/Indic catalogs show the value of an Afghan Dari resource catalog.
+3. **Curated lists attract contributors** — awesome Persian/Arabic/Indic catalogs show the value of an Dari resource catalog.
 4. **Benchmarks create credibility** — PashtoBench and ParsiNLU show native-authored evals can define quality.
 5. **Locale data needs structure** — CLDR shows dates, numbers, plurals, exemplars, keyboards, and contribution review should be structured.
 6. **Community data needs rights** — Tatoeba and Living Dictionaries show consent, licensing, and contributor workflow must be explicit.
@@ -42,7 +42,7 @@ Clear boundary: Afghan Dari, not Iranian Persian, not Moroccan Darija, not gener
 
 ### P2 — Usefulness upgrades
 
-- [ ] Awesome Afghan Dari resources page.
+- [ ] Awesome Dari resources page.
 - [ ] Dari checker prototype: prohibited Iranian terms, Iranian month names, Arabic ی/ک, mixed digits, register mixing flags.
 - [ ] JSON exports of glossaries.
 - [ ] Platform test reports: Claude, ChatGPT, Gemini, Perplexity, generic.

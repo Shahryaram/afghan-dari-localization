@@ -8,7 +8,7 @@ Tier 1: Afghan institutional and scholarly sources, including Academy of Science
 
 Tier 2: Real Afghan usage in media, NGOs, public information, business, education, and community writing.
 
-Tier 3: Iranian Persian guides and Farhangestan lists, used mainly to identify terms and patterns to avoid in Afghan Dari output.
+Tier 3: Iranian Persian guides and Farhangestan lists, used mainly to identify terms and patterns to avoid in Dari output.
 
 ## Open questions
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prototype Afghan Dari checker.
+"""Prototype Dari checker.
 
 Flags prohibited Iranian terms, Iranian month names, Arabic yeh/kaf,
 and mixed digit sets. This is a warning tool, not a final editor.
