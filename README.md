@@ -30,7 +30,8 @@ AI can help with education where schools, teachers, and materials are scarce, bu
 
 - `docs/` — main guide, clear-writing foundations, translation best practices.
 - `data/` — contrastive lexicon, domain glossaries, prohibited Iranian terms.
-- `prompts/` — core instructions for AI assistants.
+- `prompts/` — core instructions plus copy-paste prompts: translation, localization, plain/formal/legal/technical writing, education, editing.
+- `skills/` — importable skills: plain Dari writing, legal Dari plain, education Dari.
 - `platforms/` — Claude Skill, ChatGPT GPT, Gemini Gem/Skill, Perplexity Space/Project, and generic prompt adapters.
 - `research/` — research log, related initiatives, research agenda, source hierarchy, and open questions.
 - `tools/` — prototype checker and future utilities.
