@@ -6,6 +6,10 @@ Iranian Persian and Afghan Dari are closely related varieties of Persian. They s
 
 This project collects structured, reusable resources to close that gap.
 
+## Why it matters
+
+AI can help with education where schools, teachers, and materials are scarce, but only if the language is right. Output in Iranian Farsi can be fluent and still confuse Afghan students, children, and new readers. UNESCO/UNICEF reported in November 2026 that 53% of primary school-age children in Afghanistan remain outside formal general education. For many learners, clear Dari material is the only material. See `docs/why-dari-localization.md`.
+
 ## What this helps with
 
 - Localizing Iranian Persian/Farsi research, articles, and AI output for Afghanistan.
@@ -42,11 +46,11 @@ Phase 1 is text localization: differences, instructions, glossaries, examples, e
 
 Phase 2, later, is pronunciation/audio: Dari speech, text-to-speech, voiceover quality, and pronunciation resources.
 
-This repository is being prepared for public release. Before public launch, maintainers will complete privacy review, source review, and contributor guidance. License: CC BY 4.0 for docs/data, MIT for scripts/tools; see `LICENSE.md`.
+Public since December 2026, early and improving in the open. See `ROADMAP.md`. License: CC BY 4.0 for docs/data, MIT for scripts/tools; see `LICENSE.md`.
 
 ## Contributing
 
-Contributions are welcome after public launch, especially:
+Contributions are welcome, especially:
 
 - Afghan Dari term evidence from real usage.
 - Corrections to glossary rows with sources.
