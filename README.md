@@ -16,7 +16,7 @@ This project collects structured, reusable resources to close that gap.
 
 ## Start here
 
-1. Read `PLAN.md` for the project plan and phases.
+1. Read `PLAN.md` and `ACTION-PLAN.md` for the project plan, phases, research agenda, and enrichment priorities.
 2. Use `prompts/core-instructions.md` as the core instruction block.
 3. Attach or load the guides in `docs/`, glossaries in `data/glossaries/`, and `data/prohibited-iranian-terms.txt`.
 4. Choose a platform adapter in `platforms/`.
@@ -28,7 +28,10 @@ This project collects structured, reusable resources to close that gap.
 - `data/` — contrastive lexicon, domain glossaries, prohibited Iranian terms.
 - `prompts/` — core instructions for AI assistants.
 - `platforms/` — Claude Skill, ChatGPT GPT, Gemini Gem/Skill, Perplexity Space/Project, and generic prompt adapters.
-- `research/` — research log, source hierarchy, and open questions.
+- `research/` — research log, related initiatives, research agenda, source hierarchy, and open questions.
+- `tools/` — prototype checker and future utilities.
+- `catalog.json` — machine-readable resource catalog.
+- `awesome-afghan-dari-resources.md` — curated related resources.
 - `examples/` — before/after cases and failure patterns.
 - `evals/` — test cases and scoring guidance.
 - `phase-2-audio/` — later work on pronunciation, speech, and text-to-speech.

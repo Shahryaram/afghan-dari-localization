@@ -1,0 +1,122 @@
+{
+  "name": "afghan-dari-localization",
+  "title": "Afghan Dari Localization",
+  "status": "private-preview",
+  "phase": "phase-1-text-localization",
+  "languages": [
+    "fa-AF",
+    "en"
+  ],
+  "not": [
+    "fa-IR generic Persian",
+    "Moroccan Darija"
+  ],
+  "resources": [
+    {
+      "id": "guide-main",
+      "type": "guide",
+      "path": "docs/afghan-dari-writing-guide.md",
+      "status": "preliminary"
+    },
+    {
+      "id": "guide-clear-writing",
+      "type": "guide",
+      "path": "docs/dari-clear-writing-foundations.md",
+      "status": "preliminary"
+    },
+    {
+      "id": "guide-translation",
+      "type": "guide",
+      "path": "docs/translation-best-practices-dari.md",
+      "status": "preliminary"
+    },
+    {
+      "id": "prompt-core",
+      "type": "prompt",
+      "path": "prompts/core-instructions.md",
+      "status": "preliminary"
+    },
+    {
+      "id": "lexicon-contrastive",
+      "type": "data",
+      "path": "data/glossaries/glossary-starter.csv",
+      "rows": 145
+    },
+    {
+      "id": "glossary-tech-ai",
+      "type": "data",
+      "path": "data/glossaries/domain-glossary-technology-ai.csv",
+      "rows": 68
+    },
+    {
+      "id": "glossary-business",
+      "type": "data",
+      "path": "data/glossaries/domain-glossary-business-marketing.csv",
+      "rows": 78
+    },
+    {
+      "id": "glossary-ngo",
+      "type": "data",
+      "path": "data/glossaries/domain-glossary-ngo-development.csv",
+      "rows": 81
+    },
+    {
+      "id": "glossary-education",
+      "type": "data",
+      "path": "data/glossaries/domain-glossary-education-training.csv",
+      "rows": 91
+    },
+    {
+      "id": "prohibited-iranian-terms",
+      "type": "data",
+      "path": "data/prohibited-iranian-terms.txt",
+      "rows": 1057
+    },
+    {
+      "id": "adapter-claude",
+      "type": "platform",
+      "path": "platforms/claude/afghan-dari-localization/SKILL.md"
+    },
+    {
+      "id": "adapter-chatgpt",
+      "type": "platform",
+      "path": "platforms/chatgpt/instructions.md"
+    },
+    {
+      "id": "adapter-gemini",
+      "type": "platform",
+      "path": "platforms/gemini/instructions.md"
+    },
+    {
+      "id": "adapter-perplexity",
+      "type": "platform",
+      "path": "platforms/perplexity/instructions.md"
+    },
+    {
+      "id": "adapter-generic",
+      "type": "platform",
+      "path": "platforms/generic/system-prompt.md"
+    },
+    {
+      "id": "evals-seed",
+      "type": "eval",
+      "path": "evals/test-cases.csv"
+    },
+    {
+      "id": "daribench-plan",
+      "type": "eval",
+      "path": "evals/daribench.md"
+    },
+    {
+      "id": "research-agenda",
+      "type": "research",
+      "path": "research/research-agenda.md"
+    },
+    {
+      "id": "tool-dari-checker",
+      "type": "tool",
+      "path": "tools/dari_checker.py",
+      "status": "prototype"
+    }
+  ]
+}
