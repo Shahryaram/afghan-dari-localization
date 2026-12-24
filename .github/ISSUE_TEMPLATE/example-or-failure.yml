@@ -1,0 +1,29 @@
+name: Example or failure case
+description: Add a before/after example or AI failure case
+title: "[Example] "
+labels: ["examples", "evals"]
+body:
+  - type: dropdown
+    id: task
+    attributes:
+      label: Task type
+      options: [localize, translate, edit, draft, research]
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Input
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior or corrected output
+    validations:
+      required: true
+  - type: textarea
+    id: diagnosis
+    attributes:
+      label: Diagnosis
+      description: What went wrong or what rule applies?

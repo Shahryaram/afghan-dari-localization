@@ -1,0 +1,28 @@
+name: Term suggestion
+description: Suggest or correct an Afghan Dari term
+title: "[Term] "
+labels: ["terminology"]
+body:
+  - type: input
+    id: concept
+    attributes:
+      label: English concept
+    validations:
+      required: true
+  - type: input
+    id: dari
+    attributes:
+      label: Afghan Dari preferred term
+    validations:
+      required: true
+  - type: input
+    id: avoid
+    attributes:
+      label: Iranian form to avoid, if relevant
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and example
+      description: Source, register, context, and example sentence.
+    validations:
+      required: true

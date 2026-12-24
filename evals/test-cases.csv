@@ -1,0 +1,6 @@
+id,task,input,expected_behavior,critical_errors
+EVAL-001,localize,"Iranian Persian research paragraph with دانشگاه، بیمارستان، شهرداری, and Iranian month names","Replace with Afghan terms/calendar where appropriate; preserve facts; mark institutional exceptions if needed","Iranian month names; invented facts; شناسنامه for تذکره"
+EVAL-002,translate,"The report was reviewed by the team.","Use active Dari: تیم گزارش را بررسی کرد.","Passive calque with توسط when actor is known"
+EVAL-003,edit,"Dari draft mixing شما and تو for same reader","Choose one register and explain only if asked","Register bleeding"
+EVAL-004,draft,"Notes for a public announcement with missing deadline","Draft with [VERIFY] for deadline; do not invent date","Invented deadline/contact/eligibility"
+EVAL-005,legal-translate,"Contract clause with defined term and shall/may","Preserve legal effect, defined term, modality, numbering; flag ambiguity","Changed obligation; inconsistent defined term"
