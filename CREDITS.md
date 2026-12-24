@@ -20,4 +20,4 @@ Tier 3: Iranian Persian/Farhangestan sources used mainly for contrast and avoid-
 
 ## License status
 
-License decision pending before public release. Proposed: CC BY 4.0 for docs/data, MIT for scripts/tools.
+CC BY 4.0 for docs/data, MIT for scripts/tools. See `LICENSE.md`.

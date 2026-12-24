@@ -42,7 +42,7 @@ Phase 1 is text localization: differences, instructions, glossaries, examples, e
 
 Phase 2, later, is pronunciation/audio: Dari speech, text-to-speech, voiceover quality, and pronunciation resources.
 
-This repository is being prepared for public release. Before public launch, maintainers will complete privacy review, source review, license selection, and contributor guidance.
+This repository is being prepared for public release. Before public launch, maintainers will complete privacy review, source review, and contributor guidance. License: CC BY 4.0 for docs/data, MIT for scripts/tools; see `LICENSE.md`.
 
 ## Contributing
 

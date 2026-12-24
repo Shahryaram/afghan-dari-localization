@@ -118,5 +118,9 @@
       "path": "tools/dari_checker.py",
       "status": "prototype"
     }
-  ]
+  ],
+  "license": {
+    "docs_data": "CC-BY-4.0",
+    "code": "MIT"
+  }
 }

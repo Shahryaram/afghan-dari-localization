@@ -23,7 +23,7 @@ Clear boundary: Afghan Dari, not Iranian Persian, not Moroccan Darija, not gener
 
 ### P0 — Public-release foundation
 
-- [ ] Choose license: proposed CC BY 4.0 for docs/data, MIT for scripts/tools. Maintainer decision needed.
+- [x] Choose license: CC BY 4.0 for docs/data, MIT for scripts/tools.
 - [ ] Add `CREDITS.md` and source attribution rules.
 - [ ] Add `catalog.json` for guides, data, prompts, adapters, evals, tools.
 - [ ] Privacy sweep: no personal history, emails, family details, private project names.
@@ -139,7 +139,7 @@ Done in this batch:
 
 Next batch:
 
-1. License decision.
+1. License files added.
 2. README quick-start rewrite.
 3. Textbook/resource bibliography sprint.
 4. Expert consultation packet and reviewer list criteria.
